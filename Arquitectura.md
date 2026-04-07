@@ -12,9 +12,9 @@
 
 ```mermaid
 flowchart LR
-    U[Empleado del museo] --> W[Interfaz Web (JSP/HTML)]
-    W --> C[Servlets / Controladores]
-    C --> S[Lógica de negocio]
+    U[Empleado del museo] --> W[Interfaz Web JSP HTML]
+    W --> C[Servlets y Controladores]
+    C --> S[Logica de negocio]
     S --> D[(Base de Datos MySQL)]
 ```
 
