@@ -4,9 +4,9 @@
 Este manual describe cómo utilizar el sistema de registro de visitas del museo desde la perspectiva del usuario final.
 
 ## Acceso al sistema
-1. Abrir la aplicación en el navegador (http://localhost:8080)  
-2. Ingresar al sistema (si aplica autenticación)  
-3. Acceder al panel principal  
+1. Iniciar el servidor Apache Tomcat  
+2. Abrir el navegador  
+3. Acceder a: http://localhost:8080/MuseoApp    
 
 ## Funcionalidades principales
 
