@@ -7,7 +7,7 @@ Bienvenido a la Wiki del **Sistema de Registro de Visitas del Museo**.
 - [Arquitectura](Arquitectura)
 - [Requerimientos](../../README.md#requerimientos)
 - [Instalación](../../README.md#instalación)
-- [Configuración](../../README.md#configuración)
+- [Configuración](Configuración)
 - [Manual de Usuario](Manual-de-Usuario)
 - [Manual de Administrador](Manual-de-Administrador)
 - [Contribución](../../README.md#contribución)
