@@ -2,26 +2,24 @@
 
 ## Archivos principales
 
-- `.env`
-- `application.properties`
-- `application.yml` (opcional)
-- `docker-compose.yml` (opcional)
+- `web.xml`
+- `context.xml` (opcional)
+- `application.properties` (si aplica)
 
-## Ejemplo de configuración
+## Ejemplo de configuración de base de datos
 
 ```properties
-server.port=8080
-spring.datasource.url=jdbc:mysql://localhost:3306/museo_db
-spring.datasource.username=root
-spring.datasource.password=password
-spring.jpa.hibernate.ddl-auto=update
+db.url=jdbc:mysql://localhost:3306/museo_db
+db.user=root
+db.password=tu_password
 ```
 
 ## Requisitos previos
 
-- Base de datos creada (museo_db)
-- Variables de entorno definidas
+- Base de datos creada: (museo_db)
 - Credenciales válidas
+- Servidor Tomcat configurado
 - Puerto 8080 disponible
+
 
 [⬅ Volver al inicio](Home)
