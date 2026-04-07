@@ -2,35 +2,38 @@
 
 ## Componentes principales
 
-- **Frontend:** HTML, CSS (interfaz web)
-- **Backend:** Java con Spring Boot (arquitectura MVC)
+- **Frontend:** HTML, CSS, JSP
+- **Backend:** Java (Servlets / JSP)
+- **Servidor de aplicaciones:** Apache Tomcat 9
 - **Base de datos:** MySQL
-- **Infraestructura:** Aplicación local con servidor embebido (Spring Boot)
+- **Infraestructura:** Aplicación desplegada en servidor local (Tomcat)
 
 ## Diagrama
 
 ```mermaid
 flowchart LR
-    U[Empleado del museo] --> W[Interfaz Web]
-    W --> C[Controladores Spring MVC]
-    C --> S[Servicios]
-    S --> R[Repositorio]
-    R --> D[(Base de Datos MySQL)]
+    U[Empleado del museo] --> W[Interfaz Web (JSP/HTML)]
+    W --> C[Servlets / Controladores]
+    C --> S[Lógica de negocio]
+    S --> D[(Base de Datos MySQL)]
 ```
 
 ## Consideraciones
 
 ### Separación de responsabilidades
-El sistema sigue el modelo MVC, lo que permite dividir la lógica en:
-- Vista (interfaz)
-- Controlador (gestión de peticiones)
-- Modelo (datos)
+Se divide en capas:
+- Vista (JSP / HTML)
+- Controlador (Servlets)
+- Lógica (clases Java)
+- Datos (MySQL)
 
 ### Escalabilidad
-El sistema puede crecer agregando nuevas funcionalidades sin afectar las existentes.
+Puede ampliarse agregando nuevas funcionalidades sin afectar la base del sistema.
 
 ### Seguridad
-Se pueden implementar mecanismos de autenticación y control de acceso para proteger la información.
+Se pueden implementar validaciones y control de acceso a nivel de aplicación.
 
 ### Mantenibilidad
-El uso de Spring Boot y una arquitectura por capas facilita la actualización y mantenimiento del sistema.
+La estructura por capas facilita modificaciones y mantenimiento.
+
+[⬅ Volver al inicio](Home)
