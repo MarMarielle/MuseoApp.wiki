@@ -6,7 +6,7 @@ Bienvenido a la Wiki del **Sistema de Registro de Visitas del Museo**.
 - [Resumen Ejecutivo](https://github.com/MarMarielle/MuseoApp/wiki/Resumen%E2%80%90Ejecutivo)
 - [Arquitectura](Arquitectura)
 - [Requerimientos](../../README.md#requerimientos)
-- [Instalación](../../README.md#instalación)
+- [Instalación](Instalación)
 - [Configuración](Configuración)
 - [Manual de Usuario](Manual-de-Usuario)
 - [Manual de Administrador](Manual-de-Administrador)
