@@ -10,7 +10,7 @@ Bienvenido a la Wiki del **Sistema de Registro de Visitas del Museo**.
 - [Configuración](Configuración)
 - [Manual de Usuario](Manual-de-Usuario)
 - [Manual de Administrador](Manual-de-Administrador)
-- [Contribución](../../README.md#contribución)
+- [Contribución](Contribución)
 - [Roadmap](../../README.md#roadmap)
 
 ## Navegación rápida
