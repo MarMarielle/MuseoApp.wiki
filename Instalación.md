@@ -7,50 +7,40 @@ git clone https://github.com/MarMarielle/MuseoApp.git
 cd MuseoApp
 ```
 
-## Instalar dependencias
+## Generar archivo WAR
 
-### Backend
 ```bash
-mvn clean install
+mvn clean package
 ```
 
-### Frontend
-```bash
-# No aplica (incluido en el backend con Spring Boot)
+El archivo generado se encontrará en la carpeta:
+
+```
+target/MuseoApp.war
 ```
 
-## Configurar variables de entorno
+## Desplegar en Tomcat
 
-```env
-APP_PORT=8080
-DB_HOST=localhost
-DB_PORT=3306
-DB_NAME=museo_db
-DB_USER=root
-DB_PASSWORD=password
+1. Copiar el archivo `.war` en la carpeta:
+```
+apache-tomcat-9/webapps/
 ```
 
-## Ejecutar en desarrollo
+2. Iniciar el servidor Tomcat
 
-### Backend
-```bash
-mvn spring-boot:run
+3. Acceder desde el navegador:
 ```
-
-### Frontend
-```bash
-# No aplica
+http://localhost:8080/MuseoApp
 ```
 
 ## Pruebas manuales
 
-- Levantar la aplicación
-- Acceder desde el navegador en: http://localhost:8080
-- Validar operaciones básicas:
-  - Crear registros
-  - Editar registros
-  - Eliminar registros
-  - Consultar información
-- Revisar logs en consola
+- Levantar el servidor Tomcat
+- Acceder desde el navegador
+- Validar:
+  - Registro de visitas
+  - Edición de registros
+  - Eliminación de registros
+  - Consulta de información
 
 [⬅ Volver al inicio](Home)
