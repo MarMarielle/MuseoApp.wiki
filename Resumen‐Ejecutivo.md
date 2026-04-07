@@ -24,3 +24,5 @@ Se propone una plataforma web que permita:
 - Menor error humano
 - Mejor trazabilidad de la información
 - Facilidad de mantenimiento
+
+[⬅ Volver al inicio](Home)
