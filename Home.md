@@ -3,7 +3,7 @@
 Bienvenido a la Wiki del **Sistema de Registro de Visitas del Museo**.
 
 ## Contenido
-- [Resumen Ejecutivo](../../README.md#resumen-ejecutivo)
+- [Resumen Ejecutivo](Resumen-Ejecutivo)
 - [Arquitectura](Arquitectura)
 - [Requerimientos](../../README.md#requerimientos)
 - [Instalación](../../README.md#instalación)
