@@ -11,7 +11,7 @@ Bienvenido a la Wiki del **Sistema de Registro de Visitas del Museo**.
 - [Manual de Usuario](Manual-de-Usuario)
 - [Manual de Administrador](Manual-de-Administrador)
 - [Contribución](Contribución)
-- [Roadmap](../../README.md#roadmap)
+- [Roadmap](Roadmap)
 
 ## Navegación rápida
 Esta wiki centraliza la documentación funcional, técnica y operativa del proyecto.
