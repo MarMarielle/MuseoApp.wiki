@@ -11,7 +11,7 @@
 ```properties
 db.url=jdbc:mysql://localhost:3306/museo_db
 db.user=root
-db.password=tu_password
+db.password=password
 ```
 
 ## Requisitos previos
